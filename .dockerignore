@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.git
+.github
+.env
+uploads
+dist
+.vscode
+*.log
+Dockerfile
+README.md
+node_modules/
+coverage
+.cache
